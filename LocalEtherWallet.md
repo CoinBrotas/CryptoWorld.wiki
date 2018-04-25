@@ -1,5 +1,4 @@
-LocalEtherWallet is a type of online wallet that contains all your stored data that can be saved directly to your computer, allowing you to create a wallet online for free. Click the Create New Wallet button to create a wallet to store your ethereum coins!
-![](https://drive.google.com/open?id=1gAjZABvKFjzqBCmQ_u-jIUHtAQVrvMq_)
+[LocalEtherWallet](https://localetherwallet.com/) is a type of online wallet that contains all your stored data that can be saved directly to your computer, allowing you to create a wallet online for free. Click the Create New Wallet button to create a wallet to store your ethereum coins!
 
 After clicking the Create New Wallet button, enter a password in the text box and click the Create New Wallet button that will generate an encrypted password for your private key that will be used later to unlock your wallet. Click the Download button to download your private key.
 
@@ -21,6 +20,6 @@ Eth5
 
 More advanced information is also available as Ethereum Name Service (ENS), Send Offline Transaction, Contracts, DomainSale, TX Status, each with a specific function to manipulate your wallet and your data contained in the Wallet. Check each one to be an expert on the subject!
 
-Using LocalEtherWallet you can print your private key containing all the data in your Ethereum wallet, and best yet, it’s free, fast and easy to use! In this way your Ethereum wallet gets you on your computer stored in a single secure file, being easy for beginners and great for experienced in handling crypto-coins transactions.
+Using [LocalEtherWallet](https://localetherwallet.com/) you can print your private key containing all the data in your Ethereum wallet, and best yet, it’s free, fast and easy to use! In this way your Ethereum wallet gets you on your computer stored in a single secure file, being easy for beginners and great for experienced in handling crypto-coins transactions.
 
-As you may note, LocalEtherWallet allows you to manage and maintain your coins securely, ideal for storing Ethereum coins, exchange currencies at no charge, that is, using LocalEtherWallet you do not need to download files or wait for days to use your wallet, you can use your wallet to store your Ethereum coins instantly, that is, whenever you want and in your own way, managing your own password information and private keys.
+As you may note, [LocalEtherWallet](https://localetherwallet.com/) allows you to manage and maintain your coins securely, ideal for storing Ethereum coins, exchange currencies at no charge, that is, using **[LocalEtherWallet](https://localetherwallet.com/)** you do not need to download files or wait for days to use your wallet, you can use your wallet to store your Ethereum coins instantly, that is, whenever you want and in your own way, managing your own password information and private keys.
