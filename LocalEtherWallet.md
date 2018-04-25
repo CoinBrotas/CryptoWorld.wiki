@@ -1,6 +1,5 @@
 LocalEtherWallet is a type of online wallet that contains all your stored data that can be saved directly to your computer, allowing you to create a wallet online for free. Click the Create New Wallet button to create a wallet to store your ethereum coins!
-
-![](https://drive.google.com/file/d/13k_gFDNR0ToXMzxy5Tk1viMhrEOxwRUy/view?usp=sharing)
+![](https://drive.google.com/open?id=1gAjZABvKFjzqBCmQ_u-jIUHtAQVrvMq_)
 
 After clicking the Create New Wallet button, enter a password in the text box and click the Create New Wallet button that will generate an encrypted password for your private key that will be used later to unlock your wallet. Click the Download button to download your private key.
 
